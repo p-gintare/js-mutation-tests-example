@@ -1,0 +1,15 @@
+{
+  "name": "js-mutation-tests-example",
+  "type": "module",
+  "description": "Mutation testing example JS",
+  "scripts": {
+    "test": "vitest",
+    "test:coverage": "vitest --coverage.enabled",
+    "mutation": "stryker run"
+  },
+  "devDependencies": {
+    "@stryker-mutator/vitest-runner": "^9.6.1",
+    "@vitest/coverage-v8": "^4.1.4",
+    "vitest": "^4.1.4"
+  }
+}
